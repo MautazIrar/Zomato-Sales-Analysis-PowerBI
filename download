@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+.env
+.env.*
+
+# Keep local source datasets private.
+data/raw/
+users.csv
+orders.csv
+restaurant.csv
+food.csv
+menu.csv
