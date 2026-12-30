@@ -1,5 +1,7 @@
 # Zomato Sales Analysis | Power BI
 
+**Primary analytics tool:** Power BI (DAX, interactive dashboards)
+
 **Mautaz Irar** · TripleTen Business Intelligence Analytics capstone  
 **Analysis period:** October 2017 – June 2020
 
