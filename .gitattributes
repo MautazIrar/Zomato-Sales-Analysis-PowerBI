@@ -1,0 +1,2 @@
+# Supplemental Python validation and chart scripts are not the original analytics platform.
+*.py -linguist-detectable
